@@ -150,7 +150,9 @@ does not spend time re-verifying something that already matches.
 2.  **Leave `.trunk/trunk.yaml` in place, or move it to `.rtunk/rtunk.yaml`.** Both work: `rtunk`
     reads `.trunk/trunk.yaml` when no `.rtunk/rtunk.yaml` exists. Renaming is optional and can happen
     later, at your own pace — see [Configuration
-    Reference](Configuration-Reference#config-file-discovery) for the exact discovery order.
+    Reference](Configuration-Reference#config-file-discovery) for the exact discovery order. trunk's
+    own `user_trunk.yaml` and `user.yaml` next to the config are read too, as [local override
+    files](Configuration-Reference#local-override-files).
 3.  **Run `rtunk check` once and diff its findings against the last `trunk check` run.** This is the
     practical way to catch any of the six itemized divergences above in your actual configuration — a
     missing formatter finding under plain `check` (item 1), a Windows-only command that no longer
