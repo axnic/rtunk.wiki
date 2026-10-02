@@ -17,6 +17,7 @@
 *   [Actions and git hooks](Actions-And-Git-Hooks)
 *   [Keeping tools up to date](Keeping-Tools-Up-To-Date)
 *   [Cache and logs](Cache-And-Logs)
+*   [GitHub Action](GitHub-Action)
 
 **Reference**
 
